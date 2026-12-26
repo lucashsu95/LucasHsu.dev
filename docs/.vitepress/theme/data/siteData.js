@@ -54,6 +54,9 @@ export const skillTags = [
 
 // Unified timeline — sorted newest first. `date` drives ordering & display.
 export const awardTimeline = [
+  { date: "2026/12/13", year: "2026", category: "程式競賽", title: "The 2026 ICPC Asia Yunlin Regional Programming Contest", rank: "佳作", medal: "honor" },
+  { date: "2026/10/31", year: "2026", category: "程式競賽", title: "2026 ITSA 全國大專校院程式設計極客挑戰賽", rank: "佳作", medal: "honor" },
+  { date: "2026/10/17", year: "2026", category: "程式競賽", title: "115 資訊月資訊應用技能競賽（程式語言 Python 組）", rank: "團體組第 1 名 / 個人組優勝", medal: "gold" },
   { date: "2026/07/15", year: "2026", category: "程式競賽", title: "第十一屆全國科技大專校院程式競賽（TUPC 2026）", rank: "銅牌", medal: "bronze", featured: true, photosDir: "tupc-2026" },
   { date: "2026/07", year: "2026", category: "程式競賽", title: "2026 十校技職聯盟程式設計競賽研習營", rank: "研習結業", medal: "honor", featured: true, photosDir: "ten-school-xunlian-2026" },
   { date: "2026/06/06", year: "2026", category: "程式競賽", title: "跨校聯盟程式設計競賽（進階組）", rank: "優選", medal: "silver", featured: true, photosDir: "inter-school-programming-2026" },
